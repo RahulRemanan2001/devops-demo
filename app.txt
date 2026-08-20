@@ -1,2 +1,2 @@
 DevOps demo application
-Modified line for performing stash command
+Modified line for cherry pick task
